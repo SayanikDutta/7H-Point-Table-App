@@ -1,0 +1,6 @@
+{
+  "name": "7H Point Table",
+  "description": "Esports tournament point table, custom poster generator, and AI screenshot score counter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

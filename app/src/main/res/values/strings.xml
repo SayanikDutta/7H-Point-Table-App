@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">7H Point Table</string>
+    <string name="brand_badge">7H ESPORTS</string>
+
+    <!-- Navigation -->
+    <string name="nav_poster">Poster</string>
+    <string name="nav_ai_mode">AI Mode</string>
+    <string name="nav_standings">Standings</string>
+    <string name="nav_matches">Matches</string>
+    <string name="nav_teams">Teams</string>
+
+    <!-- Poster Screen -->
+    <string name="poster_title">Standings Poster</string>
+    <string name="poster_subtitle">1080 × 1080 HD export</string>
+    <string name="poster_download">Save Poster</string>
+    <string name="poster_share">Share</string>
+    <string name="poster_saved_success">Poster saved to gallery</string>
+    <string name="poster_saved_error">Could not save poster: %1$s</string>
+    <string name="poster_stat_matches">Matches</string>
+    <string name="poster_stat_leader">Leader</string>
+    <string name="poster_stat_kills">Total Kills</string>
+    <string name="poster_preview_desc">Generated 7H standings poster preview</string>
+
+    <!-- AI Mode Screen -->
+    <string name="ai_title">AI Auto Counter</string>
+    <string name="ai_subtitle">Match lobby players with end result ranks &amp; kills</string>
+    <string name="ai_hero_badge">AI VISION</string>
+    <string name="ai_hero_desc">Upload lobby screenshot(s) showing team slots and end result screenshot(s) showing placements and kills. AI reads both and calculates points for your 12 teams automatically.</string>
+    <string name="ai_lobby_title">1. Lobby Screenshots</string>
+    <string name="ai_lobby_hint">Shows team slots and player names</string>
+    <string name="ai_result_title">2. End Result Screenshots</string>
+    <string name="ai_result_hint">Shows final ranks (1–12) and kill counts</string>
+    <string name="ai_add_screenshots">Pick Screenshots</string>
+    <string name="ai_add_more">Add More</string>
+    <string name="ai_remove_image_desc">Remove selected screenshot</string>
+    <string name="ai_target_match_label">Apply results to</string>
+    <string name="ai_new_match_option">+ New Match (Match %1$d)</string>
+    <string name="ai_analyze_button">Analyze &amp; Count Points</string>
+    <string name="ai_analyzing_title">Scanning screenshots…</string>
+    <string name="ai_analyzing_subtitle">Matching lobby players with end results and scoring 12 slots</string>
+    <string name="ai_error_title">Analysis Failed</string>
+    <string name="ai_retry_button">Retry Analysis</string>
+    <string name="ai_review_title">Review Detected Points</string>
+    <string name="ai_review_subtitle">Verify or tweak any team before saving</string>
+    <string name="ai_warnings_title">Check These Notes</string>
+    <string name="ai_apply_button">Apply to Match %1$d</string>
+    <string name="ai_apply_new_button">Save as Match %1$d</string>
+    <string name="ai_clear_review">Discard</string>
+    <string name="ai_applied_success">Applied %1$d team results to Match %2$d</string>
+    <string name="ai_need_screenshots">Add at least one lobby or end result screenshot</string>
+    <string name="ai_unassigned">Unassigned</string>
+    <string name="ai_detected_prefix">Detected: %1$s</string>
+    <string name="ai_confidence_label">%1$s</string>
+    <string name="ai_missing_both_tip">Tip: For best accuracy, upload both Lobby and End Result screenshots together.</string>
+    <string name="ai_lobby_thumb_desc">Lobby screenshot %1$d</string>
+    <string name="ai_result_thumb_desc">End result screenshot %1$d</string>
+    <string name="ai_pick_slot_label">Assign to Team Slot</string>
+    <string name="ai_clear_all_shots">Clear all</string>
+
+    <!-- Standings Screen -->
+    <string name="standings_title">Overall Standings</string>
+    <string name="standings_subtitle">%1$d match(es) counted • Tiebreak: TP, Booyah, PP</string>
+    <string name="standings_col_rank">#</string>
+    <string name="standings_col_team">TEAM</string>
+    <string name="standings_col_booyah">B!</string>
+    <string name="standings_col_kp">KP</string>
+    <string name="standings_col_pp">PP</string>
+    <string name="standings_col_tp">TP</string>
+    <string name="standings_copy_whatsapp">Copy WhatsApp Text</string>
+    <string name="standings_copied">Standings copied for WhatsApp</string>
+    <string name="standings_booyah_label">%1$d Booyah</string>
+
+    <!-- Matches Screen -->
+    <string name="matches_title">Match Results</string>
+    <string name="matches_subtitle">Enter rank (1–12) and kills per team</string>
+    <string name="match_label">Match %1$d</string>
+    <string name="match_add">Add Match</string>
+    <string name="match_reset_all">Reset Results</string>
+    <string name="match_reset_title">Delete all match results?</string>
+    <string name="match_reset_message">All recorded match scores will be cleared. Your 12 team names and poster will stay saved.</string>
+    <string name="match_col_rank">Rank</string>
+    <string name="match_col_kills">Kills</string>
+    <string name="match_points_chip">PP %1$d • TP %2$d</string>
+    <string name="match_scored_summary">%1$d / 12 teams scored</string>
+    <string name="match_cleared_snackbar">All match results deleted</string>
+    <string name="match_added_snackbar">Created Match %1$d</string>
+
+    <!-- Teams Screen -->
+    <string name="teams_title">12 Team Slots</string>
+    <string name="teams_subtitle">Slot names appear on the table, poster, and AI matcher</string>
+    <string name="teams_slot_hint">Slot %1$d</string>
+    <string name="teams_reset_defaults">Reset Defaults</string>
+    <string name="teams_reset_title">Reset default team names?</string>
+    <string name="teams_reset_message">All 12 slot names will be restored to the original defaults.</string>
+    <string name="teams_reset_snackbar">Default team names restored</string>
+
+    <!-- Common -->
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_save">Save</string>
+    <string name="action_done">Done</string>
+    <string name="rank_label">Rank</string>
+    <string name="kills_label">Kills</string>
+</resources>
